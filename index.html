@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONGE - Modern Book Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>SONGE</h1>
+                    <p class="tagline">Your Literary Dream</p>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Welcome to SONGE</h2>
+            <p>Discover your next favorite book in our curated collection</p>
+            <a href="catalog.html" class="btn btn-primary">Explore Our Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Books</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="https://images.unsplash.com/photo-1543002588-d83cedbc4d60?w=300&h=400&fit=crop" alt="The Midnight Library">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="book-info">
+                        <h3>The Midnight Library</h3>
+                        <p class="author">Matt Haig</p>
+                        <p class="description">A novel about all the choices that go into a life well lived.</p>
+                        <div class="book-footer">
+                            <span class="price">$18.99</span>
+                            <button class="btn btn-add-cart" onclick="addToCart('The Midnight Library', 18.99)">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="https://images.unsplash.com/photo-1507842217343-583f20270319?w=300&h=400&fit=crop" alt="Project Hail Mary">
+                        <span class="badge">New</span>
+                    </div>
+                    <div class="book-info">
+                        <h3>Project Hail Mary</h3>
+                        <p class="author">Andy Weir</p>
+                        <p class="description">A thrilling tale of survival against impossible odds.</p>
+                        <div class="book-footer">
+                            <span class="price">$17.99</span>
+                            <button class="btn btn-add-cart" onclick="addToCart('Project Hail Mary', 17.99)">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=400&fit=crop" alt="Educated">
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="book-info">
+                        <h3>Educated</h3>
+                        <p class="author">Tara Westover</p>
+                        <p class="description">A memoir about a woman who leaves her survivalist family.</p>
+                        <div class="book-footer">
+                            <span class="price">$19.99</span>
+                            <button class="btn btn-add-cart" onclick="addToCart('Educated', 19.99)">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=400&fit=crop" alt="The Starless Sea">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="book-info">
+                        <h3>The Starless Sea</h3>
+                        <p class="author">Erin Morgenstern</p>
+                        <p class="description">A magical tale of a hidden library and adventure.</p>
+                        <div class="book-footer">
+                            <span class="price">$20.99</span>
+                            <button class="btn btn-add-cart" onclick="addToCart('The Starless Sea', 20.99)">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="catalog.html" class="btn btn-secondary">View All Books</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose SONGE Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose SONGE</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Curated Collection</h3>
+                    <p>Handpicked books from around the world</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick shipping to your door</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>Safe and encrypted transactions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Always here to help you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SONGE</h3>
+                    <p>Your destination for literary dreams and inspiring stories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SONGE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

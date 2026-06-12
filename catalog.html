@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONGE - Book Catalog</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>SONGE</h1>
+                    <p class="tagline">Your Literary Dream</p>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html" class="active">Catalog</a></li>
+                        <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section">
+        <div class="container">
+            <h1 class="page-title">Our Book Catalog</h1>
+            
+            <div class="catalog-wrapper">
+                <!-- Sidebar with Filters -->
+                <aside class="catalog-sidebar">
+                    <div class="filter-group">
+                        <h3>Search</h3>
+                        <input type="text" id="searchInput" placeholder="Search books..." class="search-input">
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Category</h3>
+                        <div class="category-filter">
+                            <label>
+                                <input type="radio" name="category" value="all" checked>
+                                <span>All Categories</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="fiction">
+                                <span>Fiction</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="mystery">
+                                <span>Mystery & Thriller</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="scifi">
+                                <span>Science Fiction</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="fantasy">
+                                <span>Fantasy</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="biography">
+                                <span>Biography</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="category" value="self-help">
+                                <span>Self-Help</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Price Range</h3>
+                        <div class="price-filter">
+                            <input type="range" id="priceRange" min="5" max="50" value="50">
+                            <p>Up to $<span id="priceValue">50</span></p>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Sort By</h3>
+                        <select id="sortSelect" class="sort-select">
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="title">Title: A to Z</option>
+                        </select>
+                    </div>
+                </aside>
+
+                <!-- Books Grid -->
+                <div class="catalog-main">
+                    <div class="books-grid" id="booksGrid">
+                        <!-- Books will be loaded here by JavaScript -->
+                    </div>
+                    <div id="noResults" class="no-results" style="display: none;">
+                        <p>No books found matching your criteria. Try adjusting your filters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SONGE</h3>
+                    <p>Your destination for literary dreams and inspiring stories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SONGE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>
